@@ -1,0 +1,64 @@
+name: Bug report
+description: Report a reproducible Clipboard problem.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Clipboard. Logs can include clipboard previews, so remove private text before posting them.
+
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: macOS 15.5
+    validations:
+      required: true
+
+  - type: input
+    id: clipboard-version
+    attributes:
+      label: Clipboard version
+      placeholder: 1.0.0
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: Describe the shortest reliable sequence that triggers the problem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted development logs
+      description: Run `make dev`, reproduce the problem, and remove copied text or other private content before pasting logs.
+      render: text
+
+  - type: checkboxes
+    id: permissions
+    attributes:
+      label: Permissions
+      options:
+        - label: Clipboard is enabled in Privacy & Security > Accessibility.
+        - label: I restarted Clipboard after changing Accessibility permission.
+

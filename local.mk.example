@@ -1,0 +1,10 @@
+# Copy this file to local.mk and set values that should persist on this Mac.
+# local.mk is ignored by Git.
+
+# A stable signing identity keeps macOS privacy permissions across rebuilds.
+# Run `make signing-identities` to list available identities.
+# SIGN_IDENTITY := Apple Development: Your Name (TEAMID)
+
+# Keychain profile created with `xcrun notarytool store-credentials`.
+# NOTARY_PROFILE := clipboard-notary
+
